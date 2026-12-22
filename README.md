@@ -35,3 +35,19 @@ This project generates 5 graphs and 4 CSV reports to understand e-commerce sales
 
 ## Conclusion
 This project helped me practice Python, data analysis and data visualization.
+## Project Graphs
+
+### 1. Monthly Revenue Trend
+![Monthly Revenue](output/01_monthly_revenue_trend.png)
+
+### 2. Revenue by Category
+![Revenue by Category](output/02_revenue_by_category.png)
+
+### 3. Top 10 Products
+![Top Products](output/03_top_10_products.png)
+
+### 4. Revenue by City
+![Revenue by City](output/04_revenue_by_city.png)
+
+### 5. Payment Method Share
+![Payment Methods](output/05_payment_method_share.png)
